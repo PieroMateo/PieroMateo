@@ -26,9 +26,7 @@ Estudio el penúltimo ciclo de **Ingeniería de Software en ISIL** (Lima, Perú)
 **Datos y herramientas**
 
 <img src="https://skillicons.dev/icons?i=mysql,sqlite,docker,git,github,postman,vscode&perline=10" alt="MySQL, SQLite, Docker, Git, GitHub, Postman, VS Code" />
-<br />
-<img src="assets/sqlserver.svg" alt="SQL Server" />
-<img src="assets/powerbi.svg" alt="Power BI" />
+<p><img src="assets/sqlserver.svg" alt="SQL Server" /> <img src="assets/powerbi.svg" alt="Power BI" /></p>
 
 ## Proyectos destacados
 
