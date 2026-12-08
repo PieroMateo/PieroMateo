@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=190&section=header&text=Piero%20Mateo&fontSize=50&fontColor=ffffff&fontAlignY=36&desc=Desarrollador%20Full%20Stack%20en%20formaci%C3%B3n%20%C2%B7%20Backend%20%C2%B7%20IA%20aplicada&descSize=17&descAlignY=58" width="100%" alt="Piero Mateo" />
+<img src="assets/banner.svg" width="100%" alt="Piero Mateo" />
 
 <p align="left">
   <a href="https://pieromateo.vercel.app/"><img src="assets/portafolio.svg" alt="Portafolio" /></a>
@@ -41,8 +41,8 @@ Estudio el penúltimo ciclo de **Ingeniería de Software en ISIL** (Lima, Perú)
 ## Estadísticas
 
 <p>
-  <img src="https://streak-stats.demolab.com?user=PieroMateo&theme=tokyonight&hide_border=true&locale=es" height="165" alt="Racha de contribuciones" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=PieroMateo&theme=tokyonight" height="165" alt="Lenguajes más usados" />
+  <img src="https://streak-stats.demolab.com?user=PieroMateo&hide_border=true&locale=es&background=1E2021&ring=EEEEEE&fire=EEEEEE&currStreakNum=EEEEEE&sideNums=EEEEEE&currStreakLabel=EEEEEE&sideLabels=BDBDBD&dates=9E9E9E&stroke=434343" height="165" alt="Racha de contribuciones" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=PieroMateo&theme=github_dark" height="165" alt="Lenguajes más usados" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=100&section=footer" width="100%" />
+<img src="assets/footer.svg" width="100%" />
