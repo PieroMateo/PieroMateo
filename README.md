@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=190&section=header&text=Piero%20Mateo&fontSize=50&fontColor=ffffff&fontAlignY=36&desc=Desarrollador%20Full%20Stack%20en%20formaci%C3%B3n%20%C2%B7%20Backend%20%C2%B7%20IA%20aplicada&descSize=17&descAlignY=58" width="100%" alt="Piero Mateo" />
 
 <p align="left">
-  <a href="https://pieromateo.vercel.app/"><img src="https://img.shields.io/badge/Portafolio-0f172a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portafolio" /></a>
+  <a href="https://pieromateo.vercel.app/"><img src="https://img.shields.io/badge/Portafolio-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio" /></a>
   <a href="https://www.linkedin.com/in/pieromateo1705"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a></p>
 
 ## Hola, soy Piero 👋
