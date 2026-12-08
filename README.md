@@ -1,8 +1,8 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=190&section=header&text=Piero%20Mateo&fontSize=50&fontColor=ffffff&fontAlignY=36&desc=Desarrollador%20Full%20Stack%20en%20formaci%C3%B3n%20%C2%B7%20Backend%20%C2%B7%20IA%20aplicada&descSize=17&descAlignY=58" width="100%" alt="Piero Mateo" />
 
 <p align="left">
-  <a href="https://pieromateo.vercel.app/"><img src="https://img.shields.io/badge/Portafolio-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio" /></a>
-  <a href="https://www.linkedin.com/in/pieromateo1705"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a></p>
+  <a href="https://pieromateo.vercel.app/"><img src="assets/portafolio.svg" alt="Portafolio" /></a>
+  <a href="https://www.linkedin.com/in/pieromateo1705"><img src="assets/linkedin.svg" alt="LinkedIn" /></a></p>
 
 ## Hola, soy Piero 👋
 
@@ -27,8 +27,8 @@ Estudio el penúltimo ciclo de **Ingeniería de Software en ISIL** (Lima, Perú)
 
 <img src="https://skillicons.dev/icons?i=mysql,sqlite,docker,git,github,postman,vscode&perline=10" alt="MySQL, SQLite, Docker, Git, GitHub, Postman, VS Code" />
 <br />
-<img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+<img src="assets/sqlserver.svg" alt="SQL Server" />
+<img src="assets/powerbi.svg" alt="Power BI" />
 
 ## Proyectos destacados
 
