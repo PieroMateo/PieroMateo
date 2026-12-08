@@ -33,8 +33,10 @@ Mi portafolio está en [pieromateo.vercel.app](https://pieromateo.vercel.app/).
 
 | Proyecto | Qué es | Stack |
 | --- | --- | --- |
+| [Santa Patricia (SISPS)](https://github.com/PieroMateo/sisps-santa-patricia) | Inventario, producción y ventas para una panadería y pastelería: almacenes, kárdex, recetas, órdenes de producción, mermas y alertas de stock. Hecho en equipo, en 4 sprints con Scrum. | React · TypeScript · Tailwind · Java Servlets · JDBC · MySQL · JWT |
 | [FlowTask](https://github.com/PieroMateo/flowtask) | Seguimiento de tareas por categoría y estado, con API REST, pruebas y Docker Compose. | FastAPI · SQLAlchemy · Angular · pytest · Docker |
 | [Hasamy](https://github.com/PieroMateo/Hasamy-microservices-springboot) | Plataforma modular con API Gateway y microservicios de seguridad, catálogo, operaciones, finanzas y personas. | Java · Spring Boot · Microservicios |
+| [CiberElectrik](https://github.com/PieroMateo/CiberElectrik5) | Tienda de electrónica con login por roles, mantenimiento de catálogos y tickets de pedido que descuentan stock. | Java · Spring Boot · Spring Security · Thymeleaf · MySQL |
 | [Portafolio](https://github.com/PieroMateo/portafolio) | Mi sitio personal con recorrido animado al hacer scroll. | React · Vite · Tailwind · GSAP |
 | [Seguros Auto](https://github.com/PieroMateo/Seguros_Auto) | Sistema en 3 capas con login contra base de datos y reportes en Excel. | C# · ADO.NET · SQL Server |
 | [Dashboard DIAH](https://github.com/PieroMateo/Proyecto-DIAH-Power-BI) | Dashboard de ventas y cuota de mercado frente a la competencia. | Power BI · Power Query |
