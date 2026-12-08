@@ -4,26 +4,27 @@
   <a href="https://pieromateo.vercel.app/"><img src="assets/portafolio.svg" alt="Portafolio" /></a>
   <a href="https://www.linkedin.com/in/pieromateo1705"><img src="assets/linkedin.svg" alt="LinkedIn" /></a></p>
 
-## Hola, soy Piero 👋
+## Hola, soy Piero
 
-Estudio el penúltimo ciclo de **Ingeniería de Software en ISIL** (Lima, Perú) y busco mi primera experiencia como **Trainee o Practicante Pre-profesional**.
+Estoy por egresar de Ingeniería de Software en ISIL, en Lima, y busco prácticas profesionales o un puesto de trainee.
 
-- 🛠️ Me gusta el backend: APIs con **FastAPI** y **Spring Boot**, bases de datos relacionales y arquitecturas por capas o microservicios.
-- 🖥️ En el frontend trabajo con **React** y **Angular**.
-- 🤖 Ahora estoy aprendiendo **IA aplicada**: integrar modelos de lenguaje en aplicaciones (RAG, evaluación) y desplegarlas con **Docker**.
-- 🌐 Mi portafolio: [pieromateo.vercel.app](https://pieromateo.vercel.app/)
+Lo que más disfruto es el backend. He hecho APIs con FastAPI y con Spring Boot, sistemas en capas y un proyecto con microservicios, casi siempre sobre MySQL o SQL Server. Para el frontend uso React y Angular.
+
+Ahora estoy aprendiendo a meter modelos de lenguaje dentro de aplicaciones y a desplegarlas con Docker.
+
+Mi portafolio está en [pieromateo.vercel.app](https://pieromateo.vercel.app/).
 
 ## Tecnologías
 
-**Lenguajes y backend**
+### Lenguajes y backend
 
 <img src="https://skillicons.dev/icons?i=py,fastapi,java,spring,cs,js,ts&perline=10" alt="Python, FastAPI, Java, Spring Boot, C#, JavaScript, TypeScript" />
 
-**Frontend**
+### Frontend
 
 <img src="https://skillicons.dev/icons?i=react,angular,tailwind,vite,html,css&perline=10" alt="React, Angular, Tailwind CSS, Vite, HTML, CSS" />
 
-**Datos y herramientas**
+### Datos y herramientas
 
 <img src="https://skillicons.dev/icons?i=mysql,sqlite,docker,git,github,postman,vscode&perline=10" alt="MySQL, SQLite, Docker, Git, GitHub, Postman, VS Code" />
 <p><img src="assets/sqlserver.svg" alt="SQL Server" /> <img src="assets/powerbi.svg" alt="Power BI" /></p>
@@ -32,11 +33,11 @@ Estudio el penúltimo ciclo de **Ingeniería de Software en ISIL** (Lima, Perú)
 
 | Proyecto | Qué es | Stack |
 | --- | --- | --- |
-| [**FlowTask**](https://github.com/PieroMateo/flowtask) | Seguimiento de tareas por categoría y estado, con API REST, pruebas y Docker Compose. | FastAPI · SQLAlchemy · Angular · pytest · Docker |
-| [**Hasamy**](https://github.com/PieroMateo/Hasamy-microservices-springboot) | Plataforma modular con API Gateway y microservicios de seguridad, catálogo, operaciones, finanzas y personas. | Java · Spring Boot · Microservicios |
-| [**Portafolio**](https://github.com/PieroMateo/portafolio) | Mi sitio personal con recorrido animado al hacer scroll. | React · Vite · Tailwind · GSAP |
-| [**Seguros Auto**](https://github.com/PieroMateo/Seguros_Auto) | Sistema en 3 capas con login contra base de datos y reportes en Excel. | C# · ADO.NET · SQL Server |
-| [**Dashboard DIAH**](https://github.com/PieroMateo/Proyecto-DIAH-Power-BI) | Dashboard de ventas y cuota de mercado frente a la competencia. | Power BI · Power Query |
+| [FlowTask](https://github.com/PieroMateo/flowtask) | Seguimiento de tareas por categoría y estado, con API REST, pruebas y Docker Compose. | FastAPI · SQLAlchemy · Angular · pytest · Docker |
+| [Hasamy](https://github.com/PieroMateo/Hasamy-microservices-springboot) | Plataforma modular con API Gateway y microservicios de seguridad, catálogo, operaciones, finanzas y personas. | Java · Spring Boot · Microservicios |
+| [Portafolio](https://github.com/PieroMateo/portafolio) | Mi sitio personal con recorrido animado al hacer scroll. | React · Vite · Tailwind · GSAP |
+| [Seguros Auto](https://github.com/PieroMateo/Seguros_Auto) | Sistema en 3 capas con login contra base de datos y reportes en Excel. | C# · ADO.NET · SQL Server |
+| [Dashboard DIAH](https://github.com/PieroMateo/Proyecto-DIAH-Power-BI) | Dashboard de ventas y cuota de mercado frente a la competencia. | Power BI · Power Query |
 
 ## Estadísticas
 
